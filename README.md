@@ -20,6 +20,17 @@ The wolf must imitate NPC behaviour, blend into the environment, and secretly el
 - 10+ unique maps with distinct mechanics and disguises
 - Independently designed and developed
 
+
+## Gameplay
+
+<img src="Screenshot1.jpg" width="100%">
+
+<p align="center">
+  <img src="Screenshot2.jpg" width="49%">
+  <img src="Screenshot3.jpg" width="49%">
+</p>
+
+
 ## Technical Highlights
 
 ### Multiplayer Networking
